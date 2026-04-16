@@ -74,12 +74,12 @@ export default function LandingPage() {
       carouselItems={[
         {
           id: "1",
-          imageSrc: "http://img.b2bpic.net/free-photo/still-life-wireless-cyberpunk-headphones_23-2151072191.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/still-life-wireless-cyberpunk-headphones_23-2151072191.jpg?_wi=1",
           imageAlt: "modern heat-not-burn device",
         },
         {
           id: "2",
-          imageSrc: "http://img.b2bpic.net/free-photo/monochrome-beauty-product-skincare_23-2151307291.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/monochrome-beauty-product-skincare_23-2151307291.jpg?_wi=1",
           imageAlt: "minimalist product packaging",
         },
         {
@@ -195,7 +195,7 @@ export default function LandingPage() {
           description: "Discreet, plain packaging for every order.",
           bentoComponent: "reveal-icon",
           icon: Lock,
-          imageSrc: "http://img.b2bpic.net/free-photo/still-life-wireless-cyberpunk-headphones_23-2151072191.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/still-life-wireless-cyberpunk-headphones_23-2151072191.jpg?_wi=2",
           imageAlt: "Macro shot of spray can nozzle",
         },
         {
@@ -203,7 +203,7 @@ export default function LandingPage() {
           description: "Support on device compatibility.",
           bentoComponent: "reveal-icon",
           icon: HelpCircle,
-          imageSrc: "http://img.b2bpic.net/free-photo/monochrome-beauty-product-skincare_23-2151307291.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/monochrome-beauty-product-skincare_23-2151307291.jpg?_wi=2",
           imageAlt: "Macro shot of spray can nozzle",
         },
       ]}
