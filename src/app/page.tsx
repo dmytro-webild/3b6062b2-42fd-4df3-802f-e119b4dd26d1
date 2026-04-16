@@ -75,14 +75,14 @@ export default function LandingPage() {
   <div id="about" data-section="about">
       <TestimonialAboutCard
       useInvertedBackground={false}
-      tag="Our Promise"
-      title="Discreet Quality, UK-Wide."
-      description="We understand the need for convenience and quality. That's why we focus on tobacco-free rods that deliver a consistent, clean experience."
-      subdescription="Our team ensures every order is dispatched with care, ensuring discreet packaging and fast tracked delivery to your door across the UK."
+      tag="Our Company"
+      title="British-Based Excellence."
+      description="Based in the heart of the UK, we are dedicated to providing premium alternatives for heat-not-burn enthusiasts. We specialize in high-quality, tobacco-free consumables that meet rigorous standards."
+      subdescription="Our mission is to prioritize quality, privacy, and speed. Every product we source is rigorously tested for consistency, and our UK-based operations ensure seamless, discreet logistics from our warehouse directly to you."
       icon={ShieldCheck}
       imageSrc="http://img.b2bpic.net/free-photo/minimalist-computer-desk-setup-with-hard-drive_58702-17202.jpg"
       mediaAnimation="slide-up"
-      imageAlt="modern minimalist workspace"
+      imageAlt="Our UK operations center"
     />
   </div>
 
@@ -175,31 +175,25 @@ export default function LandingPage() {
       useInvertedBackground={true}
       testimonials={[
         {
-          id: "1",          name: "Sarah J.",          role: "User",          company: "UK",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/smiling-businessman-standing-airport_107420-85035.jpg",          imageAlt: "professional adult portrait"},
+          id: "1",          name: "James L.",          role: "Verified Customer",          company: "UK",          rating: 5,
+          imageSrc: "http://img.b2bpic.net/free-photo/smiling-businessman-standing-airport_107420-85035.jpg",          imageAlt: "Customer Review 1"},
         {
-          id: "2",          name: "Mark D.",          role: "User",          company: "UK",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/clear-empty-photographer-studio-background-abstract-background-texture-beauty-dark-light-clear-blue-cold-gray-snowy-white-gradient-flat-wall-floor-empty-spacious-room-winter-interior_1258-53070.jpg",          imageAlt: "diverse professional portrait"},
+          id: "2",          name: "Claire T.",          role: "Verified Customer",          company: "UK",          rating: 5,
+          imageSrc: "http://img.b2bpic.net/free-photo/clear-empty-photographer-studio-background-abstract-background-texture-beauty-dark-light-clear-blue-cold-gray-snowy-white-gradient-flat-wall-floor-empty-spacious-room-winter-interior_1258-53070.jpg",          imageAlt: "Customer Review 2"},
         {
-          id: "3",          name: "Emily R.",          role: "User",          company: "UK",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/rococo-style-photography-beautiful-woman_23-2151916469.jpg",          imageAlt: "confident adult headshot"},
-        {
-          id: "4",          name: "David K.",          role: "User",          company: "UK",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-portrait-teenager-woman_23-2149453488.jpg",          imageAlt: "stylish person headshot"},
-        {
-          id: "5",          name: "Laura S.",          role: "User",          company: "UK",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/attractive-blond-business-woman-white-shirt-eyeglasses-crossed-arms-grey-background_613910-11786.jpg",          imageAlt: "mature professional headshot"},
+          id: "3",          name: "Robert B.",          role: "Verified Customer",          company: "UK",          rating: 5,
+          imageSrc: "http://img.b2bpic.net/free-photo/rococo-style-photography-beautiful-woman_23-2151916469.jpg",          imageAlt: "Customer Review 3"},
       ]}
       kpiItems={[
         {
-          value: "10k+",          label: "Orders Dispatched"},
+          value: "10k+",          label: "UK Orders Dispatched"},
         {
-          value: "4.9/5",          label: "Customer Rating"},
+          value: "4.9/5",          label: "Customer Satisfaction"},
         {
-          value: "24h",          label: "Avg Response Time"},
+          value: "24h",          label: "Fast Support Response"},
       ]}
-      title="Trusted by Adults"
-      description="Join our community of satisfied users across the UK."
+      title="Trusted by UK Customers"
+      description="See why our customers prefer HeatProduct for their consumables."
     />
   </div>
 
@@ -209,16 +203,16 @@ export default function LandingPage() {
       useInvertedBackground={false}
       faqs={[
         {
-          id: "1",          title: "Are these tobacco-free?",          content: "Yes, our rods are completely tobacco-free."},
+          id: "1",          title: "Are your products compatible with my device?",          content: "Our rods are engineered for universal compatibility with all standard heat-not-burn devices currently on the market."},
         {
-          id: "2",          title: "How long does shipping take?",          content: "We dispatch fast with UK tracked options."},
+          id: "2",          title: "Where are you based?",          content: "We are a fully UK-based business, operating out of our specialized logistics hub for fast domestic shipping."},
         {
-          id: "3",          title: "Do you offer wholesale?",          content: "Yes, please contact us via our contact form."},
+          id: "3",          title: "Is the product tobacco-free?",          content: "Yes, all our rods use premium plant-based materials and are 100% tobacco-free."},
         {
-          id: "4",          title: "Is age verification required?",          content: "Yes, all products are 18+ and verified."},
+          id: "4",          title: "How do I track my order?",          content: "Once dispatched, you will receive a tracking link via email providing full real-time updates from our UK couriers."},
       ]}
       title="Frequently Asked Questions"
-      description="Have questions about our rods or delivery?"
+      description="Everything you need to know about our products and UK service."
       faqsAnimation="slide-up"
     />
   </div>
@@ -228,10 +222,12 @@ export default function LandingPage() {
       useInvertedBackground={true}
       background={{
         variant: "rotated-rays-animated"}}
-      text="Ready to switch to a cleaner experience? We are here to help."
+      text="Questions? Get in touch with our UK support team."
       buttons={[
         {
-          text: "Contact Support",          href: "mailto:hello@heatproduct.co.uk"},
+          text: "Email: support@heatproduct.co.uk",          href: "mailto:support@heatproduct.co.uk"},
+        {
+          text: "Office: Manchester, UK",          href: "#"},
       ]}
     />
   </div>
@@ -241,37 +237,26 @@ export default function LandingPage() {
       logoText="HeatProduct"
       columns={[
         {
-          title: "Shop",          items: [
-            {
-              label: "All Products",              href: "#products"},
-            {
-              label: "Bundles",              href: "#"},
-            {
-              label: "New Arrivals",              href: "#"},
+          title: "Our Store",          items: [
+            { label: "All Products", href: "#products" },
+            { label: "Bundles", href: "#" },
           ],
         },
         {
-          title: "Support",          items: [
-            {
-              label: "Delivery Info",              href: "#"},
-            {
-              label: "Returns",              href: "#"},
-            {
-              label: "Contact Us",              href: "#contact"},
+          title: "Customer Service",          items: [
+            { label: "Delivery (UK Wide)", href: "#" },
+            { label: "Contact Support", href: "#contact" },
           ],
         },
         {
-          title: "Legal",          items: [
-            {
-              label: "Age Verification",              href: "#"},
-            {
-              label: "Privacy Policy",              href: "#"},
-            {
-              label: "Terms of Service",              href: "#"},
+          title: "Compliance & Legal",          items: [
+            { label: "UK Age Verification", href: "#" },
+            { label: "GDPR Privacy Policy", href: "#" },
+            { label: "Terms of Trade", href: "#" },
           ],
         },
       ]}
-      copyrightText="© 2025 HeatProduct.co.uk | 18+ Only"
+      copyrightText="© 2025 HeatProduct.co.uk | UK Compliance 18+"
     />
   </div>
       </ReactLenis>
