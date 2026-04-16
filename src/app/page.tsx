@@ -32,22 +32,10 @@ export default function LandingPage() {
   <div id="nav" data-section="nav">
       <NavbarStyleFullscreen
       navItems={[
-        {
-          name: "Home",
-          id: "hero",
-        },
-        {
-          name: "Shop",
-          id: "products",
-        },
-        {
-          name: "About",
-          id: "about",
-        },
-        {
-          name: "Contact",
-          id: "contact",
-        },
+        { name: "Home", id: "hero" },
+        { name: "Shop", id: "products" },
+        { name: "About", id: "about" },
+        { name: "Contact", id: "contact" },
       ]}
       brandName="HeatProduct"
     />
@@ -56,52 +44,29 @@ export default function LandingPage() {
   <div id="hero" data-section="hero">
       <HeroBillboardRotatedCarousel
       background={{
-        variant: "rotated-rays-animated",
-      }}
+        variant: "rotated-rays-animated"}}
       title="Clean, Tobacco-Free, Delivered."
       description="Experience the next generation of heat-not-burn consumables. Fast UK delivery, discreet packaging, and premium consistency for the discerning adult user."
       tag="18+ Adult Only"
       buttons={[
         {
-          text: "Shop Now",
-          href: "#products",
-        },
+          text: "Shop Now",          href: "#products"},
         {
-          text: "Learn More",
-          href: "#about",
-        },
+          text: "Learn More",          href: "#about"},
       ]}
       carouselItems={[
         {
-          id: "1",
-          imageSrc: "http://img.b2bpic.net/free-photo/still-life-wireless-cyberpunk-headphones_23-2151072191.jpg?_wi=1",
-          imageAlt: "modern heat-not-burn device",
-        },
+          id: "1",          imageSrc: "http://img.b2bpic.net/free-photo/still-life-wireless-cyberpunk-headphones_23-2151072191.jpg",          imageAlt: "modern heat-not-burn device"},
         {
-          id: "2",
-          imageSrc: "http://img.b2bpic.net/free-photo/monochrome-beauty-product-skincare_23-2151307291.jpg?_wi=1",
-          imageAlt: "minimalist product packaging",
-        },
+          id: "2",          imageSrc: "http://img.b2bpic.net/free-photo/monochrome-beauty-product-skincare_23-2151307291.jpg",          imageAlt: "minimalist product packaging"},
         {
-          id: "3",
-          imageSrc: "http://img.b2bpic.net/free-photo/blurred-detail-water-droplets-golden-feather-surface-against-black-background_23-2148114561.jpg",
-          imageAlt: "macro product detail",
-        },
+          id: "3",          imageSrc: "http://img.b2bpic.net/free-photo/blurred-detail-water-droplets-golden-feather-surface-against-black-background_23-2148114561.jpg",          imageAlt: "macro product detail"},
         {
-          id: "4",
-          imageSrc: "http://img.b2bpic.net/free-photo/cigarettes-blue-background_23-2148537755.jpg",
-          imageAlt: "person using heated device",
-        },
+          id: "4",          imageSrc: "http://img.b2bpic.net/free-photo/cigarettes-blue-background_23-2148537755.jpg",          imageAlt: "person using heated device"},
         {
-          id: "5",
-          imageSrc: "http://img.b2bpic.net/free-photo/golden-gift-box-with-lid_187299-47742.jpg",
-          imageAlt: "fast shipping package",
-        },
+          id: "5",          imageSrc: "http://img.b2bpic.net/free-photo/golden-gift-box-with-lid_187299-47742.jpg",          imageAlt: "fast shipping package"},
         {
-          id: "6",
-          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-blonde-woman-blue-light_23-2149478981.jpg",
-          imageAlt: "tech abstract speed lines",
-        },
+          id: "6",          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-blonde-woman-blue-light_23-2149478981.jpg",          imageAlt: "tech abstract speed lines"},
       ]}
       tagIcon={Shield}
     />
@@ -129,47 +94,17 @@ export default function LandingPage() {
       useInvertedBackground={false}
       products={[
         {
-          id: "p1",
-          name: "Signature Original",
-          price: "£15.99",
-          imageSrc: "http://img.b2bpic.net/free-photo/white-cell-phone-box-background_58702-4755.jpg",
-          imageAlt: "modern packaging design",
-        },
+          id: "p1",          name: "Signature Original",          price: "£15.99",          imageSrc: "http://img.b2bpic.net/free-photo/white-cell-phone-box-background_58702-4755.jpg",          imageAlt: "modern packaging design"},
         {
-          id: "p2",
-          name: "Cool Mint Refresh",
-          price: "£15.99",
-          imageSrc: "http://img.b2bpic.net/free-photo/plain-white-pill-bottle-with-cap-white-background_9975-133694.jpg",
-          imageAlt: "mint flavor product branding",
-        },
+          id: "p2",          name: "Cool Mint Refresh",          price: "£15.99",          imageSrc: "http://img.b2bpic.net/free-photo/plain-white-pill-bottle-with-cap-white-background_9975-133694.jpg",          imageAlt: "mint flavor product branding"},
         {
-          id: "p3",
-          name: "Forest Berry",
-          price: "£15.99",
-          imageSrc: "http://img.b2bpic.net/free-photo/view-vacuum-cleaner-robot-flat-surface-floor_23-2151736729.jpg",
-          imageAlt: "berry flavor product packaging",
-        },
+          id: "p3",          name: "Forest Berry",          price: "£15.99",          imageSrc: "http://img.b2bpic.net/free-photo/view-vacuum-cleaner-robot-flat-surface-floor_23-2151736729.jpg",          imageAlt: "berry flavor product packaging"},
         {
-          id: "p4",
-          name: "Robust Tobacco",
-          price: "£15.99",
-          imageSrc: "http://img.b2bpic.net/free-photo/still-life-tech-device_23-2150722708.jpg",
-          imageAlt: "dark themed product packaging",
-        },
+          id: "p4",          name: "Robust Tobacco",          price: "£15.99",          imageSrc: "http://img.b2bpic.net/free-photo/still-life-tech-device_23-2150722708.jpg",          imageAlt: "dark themed product packaging"},
         {
-          id: "p5",
-          name: "Value Multi-Pack (5)",
-          price: "£65.00",
-          imageSrc: "http://img.b2bpic.net/free-photo/minimalist-white-drawer-with-blue-handle_187299-47863.jpg",
-          imageAlt: "product bundle stacks",
-        },
+          id: "p5",          name: "Value Multi-Pack (5)",          price: "£65.00",          imageSrc: "http://img.b2bpic.net/free-photo/minimalist-white-drawer-with-blue-handle_187299-47863.jpg",          imageAlt: "product bundle stacks"},
         {
-          id: "p6",
-          name: "Limited Edition Gold",
-          price: "£19.99",
-          imageSrc: "http://img.b2bpic.net/free-photo/black-paper-bag-lying-many-colorful-labels-with-sale-offer_23-2147930898.jpg",
-          imageAlt: "limited edition product design",
-        },
+          id: "p6",          name: "Limited Edition Gold",          price: "£19.99",          imageSrc: "http://img.b2bpic.net/free-photo/black-paper-bag-lying-many-colorful-labels-with-sale-offer_23-2147930898.jpg",          imageAlt: "limited edition product design"},
       ]}
       title="Shop Our Range"
       description="Premium tobacco-free rods tailored for heat-not-burn devices. Explore our selection of strengths and flavours."
@@ -183,28 +118,13 @@ export default function LandingPage() {
       useInvertedBackground={true}
       features={[
         {
-          title: "UK Fast Shipping",
-          description: "Tracked, reliable dispatch across the UK.",
-          bentoComponent: "reveal-icon",
-          icon: Truck,
-          imageSrc: "http://img.b2bpic.net/free-photo/macro-shot-spray-can-nozzle_23-2147839376.jpg",
-          imageAlt: "Macro shot of spray can nozzle",
+          title: "UK Fast Shipping",          description: "Tracked, reliable dispatch across the UK.",          bentoComponent: "reveal-icon",          icon: Truck
         },
         {
-          title: "Total Privacy",
-          description: "Discreet, plain packaging for every order.",
-          bentoComponent: "reveal-icon",
-          icon: Lock,
-          imageSrc: "http://img.b2bpic.net/free-photo/still-life-wireless-cyberpunk-headphones_23-2151072191.jpg?_wi=2",
-          imageAlt: "Macro shot of spray can nozzle",
+          title: "Total Privacy",          description: "Discreet, plain packaging for every order.",          bentoComponent: "reveal-icon",          icon: Lock
         },
         {
-          title: "Expert Guidance",
-          description: "Support on device compatibility.",
-          bentoComponent: "reveal-icon",
-          icon: HelpCircle,
-          imageSrc: "http://img.b2bpic.net/free-photo/monochrome-beauty-product-skincare_23-2151307291.jpg?_wi=2",
-          imageAlt: "Macro shot of spray can nozzle",
+          title: "Expert Guidance",          description: "Support on device compatibility.",          bentoComponent: "reveal-icon",          icon: HelpCircle
         },
       ]}
       title="Why Choose HeatProduct?"
@@ -219,50 +139,27 @@ export default function LandingPage() {
       useInvertedBackground={false}
       plans={[
         {
-          id: "single",
-          name: "Single Pack",
-          price: "£15.99",
-          features: [
-            "Fast dispatch",
-            "Standard support",
-          ],
+          id: "single",          name: "Single Pack",          price: "£15.99",          features: [
+            "Fast dispatch",            "Standard support"],
           buttons: [
             {
-              text: "Buy Now",
-              href: "#",
-            },
+              text: "Buy Now",              href: "#"},
           ],
         },
         {
-          id: "bundle",
-          name: "Monthly Bundle",
-          price: "£65.00",
-          badge: "Most Popular",
-          features: [
-            "Save 15%",
-            "Free UK shipping",
-            "Auto-reorder ready",
-          ],
+          id: "bundle",          name: "Monthly Bundle",          price: "£65.00",          badge: "Most Popular",          features: [
+            "Save 15%",            "Free UK shipping",            "Auto-reorder ready"],
           buttons: [
             {
-              text: "Subscribe",
-              href: "#",
-            },
+              text: "Subscribe",              href: "#"},
           ],
         },
         {
-          id: "retail",
-          name: "Retail Inquiry",
-          price: "Custom",
-          features: [
-            "Reliable supply",
-            "Dedicated account",
-          ],
+          id: "retail",          name: "Retail Inquiry",          price: "Custom",          features: [
+            "Reliable supply",            "Dedicated account"],
           buttons: [
             {
-              text: "Contact Us",
-              href: "#contact",
-            },
+              text: "Contact Us",              href: "#contact"},
           ],
         },
       ]}
@@ -278,64 +175,28 @@ export default function LandingPage() {
       useInvertedBackground={true}
       testimonials={[
         {
-          id: "1",
-          name: "Sarah J.",
-          role: "User",
-          company: "UK",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/smiling-businessman-standing-airport_107420-85035.jpg",
-          imageAlt: "professional adult portrait",
-        },
+          id: "1",          name: "Sarah J.",          role: "User",          company: "UK",          rating: 5,
+          imageSrc: "http://img.b2bpic.net/free-photo/smiling-businessman-standing-airport_107420-85035.jpg",          imageAlt: "professional adult portrait"},
         {
-          id: "2",
-          name: "Mark D.",
-          role: "User",
-          company: "UK",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/clear-empty-photographer-studio-background-abstract-background-texture-beauty-dark-light-clear-blue-cold-gray-snowy-white-gradient-flat-wall-floor-empty-spacious-room-winter-interior_1258-53070.jpg",
-          imageAlt: "diverse professional portrait",
-        },
+          id: "2",          name: "Mark D.",          role: "User",          company: "UK",          rating: 5,
+          imageSrc: "http://img.b2bpic.net/free-photo/clear-empty-photographer-studio-background-abstract-background-texture-beauty-dark-light-clear-blue-cold-gray-snowy-white-gradient-flat-wall-floor-empty-spacious-room-winter-interior_1258-53070.jpg",          imageAlt: "diverse professional portrait"},
         {
-          id: "3",
-          name: "Emily R.",
-          role: "User",
-          company: "UK",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/rococo-style-photography-beautiful-woman_23-2151916469.jpg",
-          imageAlt: "confident adult headshot",
-        },
+          id: "3",          name: "Emily R.",          role: "User",          company: "UK",          rating: 5,
+          imageSrc: "http://img.b2bpic.net/free-photo/rococo-style-photography-beautiful-woman_23-2151916469.jpg",          imageAlt: "confident adult headshot"},
         {
-          id: "4",
-          name: "David K.",
-          role: "User",
-          company: "UK",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-portrait-teenager-woman_23-2149453488.jpg",
-          imageAlt: "stylish person headshot",
-        },
+          id: "4",          name: "David K.",          role: "User",          company: "UK",          rating: 5,
+          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-portrait-teenager-woman_23-2149453488.jpg",          imageAlt: "stylish person headshot"},
         {
-          id: "5",
-          name: "Laura S.",
-          role: "User",
-          company: "UK",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/attractive-blond-business-woman-white-shirt-eyeglasses-crossed-arms-grey-background_613910-11786.jpg",
-          imageAlt: "mature professional headshot",
-        },
+          id: "5",          name: "Laura S.",          role: "User",          company: "UK",          rating: 5,
+          imageSrc: "http://img.b2bpic.net/free-photo/attractive-blond-business-woman-white-shirt-eyeglasses-crossed-arms-grey-background_613910-11786.jpg",          imageAlt: "mature professional headshot"},
       ]}
       kpiItems={[
         {
-          value: "10k+",
-          label: "Orders Dispatched",
-        },
+          value: "10k+",          label: "Orders Dispatched"},
         {
-          value: "4.9/5",
-          label: "Customer Rating",
-        },
+          value: "4.9/5",          label: "Customer Rating"},
         {
-          value: "24h",
-          label: "Avg Response Time",
-        },
+          value: "24h",          label: "Avg Response Time"},
       ]}
       title="Trusted by Adults"
       description="Join our community of satisfied users across the UK."
@@ -348,25 +209,13 @@ export default function LandingPage() {
       useInvertedBackground={false}
       faqs={[
         {
-          id: "1",
-          title: "Are these tobacco-free?",
-          content: "Yes, our rods are completely tobacco-free.",
-        },
+          id: "1",          title: "Are these tobacco-free?",          content: "Yes, our rods are completely tobacco-free."},
         {
-          id: "2",
-          title: "How long does shipping take?",
-          content: "We dispatch fast with UK tracked options.",
-        },
+          id: "2",          title: "How long does shipping take?",          content: "We dispatch fast with UK tracked options."},
         {
-          id: "3",
-          title: "Do you offer wholesale?",
-          content: "Yes, please contact us via our contact form.",
-        },
+          id: "3",          title: "Do you offer wholesale?",          content: "Yes, please contact us via our contact form."},
         {
-          id: "4",
-          title: "Is age verification required?",
-          content: "Yes, all products are 18+ and verified.",
-        },
+          id: "4",          title: "Is age verification required?",          content: "Yes, all products are 18+ and verified."},
       ]}
       title="Frequently Asked Questions"
       description="Have questions about our rods or delivery?"
@@ -378,14 +227,11 @@ export default function LandingPage() {
       <ContactText
       useInvertedBackground={true}
       background={{
-        variant: "rotated-rays-animated",
-      }}
+        variant: "rotated-rays-animated"}}
       text="Ready to switch to a cleaner experience? We are here to help."
       buttons={[
         {
-          text: "Contact Support",
-          href: "mailto:hello@heatproduct.co.uk",
-        },
+          text: "Contact Support",          href: "mailto:hello@heatproduct.co.uk"},
       ]}
     />
   </div>
@@ -395,54 +241,33 @@ export default function LandingPage() {
       logoText="HeatProduct"
       columns={[
         {
-          title: "Shop",
-          items: [
+          title: "Shop",          items: [
             {
-              label: "All Products",
-              href: "#products",
-            },
+              label: "All Products",              href: "#products"},
             {
-              label: "Bundles",
-              href: "#",
-            },
+              label: "Bundles",              href: "#"},
             {
-              label: "New Arrivals",
-              href: "#",
-            },
+              label: "New Arrivals",              href: "#"},
           ],
         },
         {
-          title: "Support",
-          items: [
+          title: "Support",          items: [
             {
-              label: "Delivery Info",
-              href: "#",
-            },
+              label: "Delivery Info",              href: "#"},
             {
-              label: "Returns",
-              href: "#",
-            },
+              label: "Returns",              href: "#"},
             {
-              label: "Contact Us",
-              href: "#contact",
-            },
+              label: "Contact Us",              href: "#contact"},
           ],
         },
         {
-          title: "Legal",
-          items: [
+          title: "Legal",          items: [
             {
-              label: "Age Verification",
-              href: "#",
-            },
+              label: "Age Verification",              href: "#"},
             {
-              label: "Privacy Policy",
-              href: "#",
-            },
+              label: "Privacy Policy",              href: "#"},
             {
-              label: "Terms of Service",
-              href: "#",
-            },
+              label: "Terms of Service",              href: "#"},
           ],
         },
       ]}
